@@ -34,7 +34,7 @@ Z2R Mapper provides a graphical map of all four overworld areas.
 * Towns have the town name appearing beneath them.  So does North Palace.
 Here is a sample screenshot:
 
-image
+![](images/OverworldMapDemo.png)
 
 This screenshot shows one item cave containing a pbag, one forest tile containing a red jar, three forced encounter tiles, the right-hand entrance to Fairy cave, and Great Palace.
 
@@ -215,12 +215,7 @@ image
 
 These rooms are marked as Glove Required, Downstab Required when going from left to right, and Glove Required, Upstab Required when going from right to left.  There is no Jump or Fairy requirement for these rooms.  It is possible to get from right to left without Jump or Fairy.
 
-### Drop From Room #1
-image
-
-Should be obvious, but downstab is not required.
-
-### Drop From Room #2
+### Glove or Fairy Room
 image
 
 This room requires the glove or Fairy spell.  It does not require upstab.  If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”.  If this room appears in a route along with other glove-required rooms, then the requirement will simply read “glove required”.
