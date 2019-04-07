@@ -81,7 +81,7 @@ There are two exits back to Western Hyrule.
 ### Eastern Hyrule Map Page
 The Eastern Hyrule map will start out centered on the raft arrival location.
 
-Eastern Hyrule has four passthrough caves.  These are labeled A through D in the order they are encountered in the vanilla game.  The letter assignment maps to the vanilla game as follows:
+Eastern Hyrule has four passthrough caves.  These are labeled A through D in the order they are encountered in the vanilla game.  The letter assignment maps to the caves as follows:
 * A – Cave north of Nabooru
 * B – Tektite Cave (cave that connects to New Kasuto)
 * C – First VoD cave
@@ -145,8 +145,8 @@ By default, this screen will show only the requirements to get to the item or to
 Requirements can be either “No requirements”, or any combination of the following:
 * N locked doors – If you don’t have the Magic Key, you will need this many small keys and/or Fairy casts.
 * Glove required
-* Jump or Fairy required – There is a room that requires either Jump or Fairy to pass through.
-* Glove or Fairy required – There is a room that requires either the glove or Fairy spell to pass through.  Only occurs in Great Palace.
+* Jump or Fairy required – Either spell will work to get through.
+* Glove or Fairy required – Either the glove or Fairy spell will work to get through.  Only occurs in Great Palace.
 * Fairy required – There is a room that requires the Fairy spell to pass through.  Jump will not work.
 * Upstab required – Will occur with Glove Required.
 * Downstab required – Will occur with Glove Required.
@@ -165,7 +165,7 @@ Toggle on/off display of requirements.  Checked by default.
 Check this to show routes going directly from the item room to the boss.  Unchecked by default.
 
 ### Locked Door Count for Entrance to Item Routing
-The locked door count for palace entrance to the item always includes the locked door in front of the item.  Routes going from the item room to the boss do not include this door.
+The locked door count for Entrance to Item always includes the locked door in front of the item.  Routes going from Item to Boss do not include this door.
 
 ## Special Routing Considerations for Palace 6
 ### Glove Blocked Drop Room
@@ -173,34 +173,34 @@ P6 has a drop to room that is essentially glove-blocked.  You may only exit left
 
 image
 
-However, it’s possible that the drop from room is aligned such that you will land on the ceiling, which you means you can exit left without the glove.  If this is the case, then this room will not trigger the “glove required” requirement.
+However, it’s possible that the drop from room is aligned such that you will land on the ceiling, which means you can exit left without the glove.  If this is the case, then this room will not trigger the “glove required” requirement.
 
 ### Infinite Loop Pits
 P6 has a room that is both drop from and drop to and has left and right exits.  This room may trigger extra routing solutions.  If a route passes straight through this room left-to-right or right-to-left and this room is part of a circular pit, it will trigger the extra route.  The extra route will pass through all the drops once and then continue on in the intended direction.
 
 Example of extra routes:
-Palace 6: Cross
-  Entrance to Boss:
-    Route 1: down, right, right, right, right, right, up, right, **drop, drop, drop,** right, drop, right
-    Route 2: down, right, right, right, right, right, up, right, right, drop, right
-    Route 3: down, right, right, right, right, right, right, right, **drop, drop, drop,** right, drop, right
-    Route 4: down, right, right, right, right, right, right, right, right, drop, right
+
+Route 1: down, right, right, right, right, right, up, right, _**drop, drop, drop,**_ right, drop, right
+
+Route 2: down, right, right, right, right, right, up, right, right, drop, right
+
+Route 3: down, right, right, right, right, right, right, right, _**drop, drop, drop,**_ right, drop, right
+
+Route 4: down, right, right, right, right, right, right, right, right, drop, right
 
 ### Rebonack Guarding Item
-Entrace to Item routes for palace 6 will always be flagged as Rebonack required.  If the passthrough Rebonack also appears on the way to the item room, the route requirement will read as “Rebonack required x 2”.
-Note: Even though Rebonac drops a key, both the locked door and the Rebonack are included in the requirements list.
+Entrance to Item routes for palace 6 will always be flagged as Rebonack required.  If the passthrough Rebonack also appears on the way to the item room, the requirement will read as “Rebonack required x 2”.
+
+Note: Even though Rebonack drops a key, both the locked door and the Rebonack are included in the requirements list.
 
 image
 
 For Item room to Boss routing, neither the Rebonack nor the locked door are counted.
 
 ### Passthrough Rebonack
-The passthrough Rebonack drops a key but has no locked door.  This mean you get one extra key.  This may or may not help you with locked doors.  It depends on whether or not he is placed after the last locked door.
+The passthrough Rebonack drops a key but has no locked door.  This mean you get an extra key.  This may or may not help you with locked doors.  It depends on whether or not he is placed after the last locked door.
 
 image
-
-Passthrough Rebonack
-The passthrough Rebonack drops a key but has no locked door.  This mean you get one extra key.  This may or may not help you with locked doors.  It depends on whether or not he is placed after the last locked door.
 
 ## Special Routing Considerations for Great Palace
 Some rooms in Great Palace require special consideration.
@@ -223,8 +223,9 @@ Should be obvious, but downstab is not required.
 ### Drop From Room #2
 image
 
-This room requires the glove or Fairy spell.  It does not require upstab.  If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”.  If this room appears in a route along with other glove-required rooms, then the routing requirements will simply read “glove required”.
+This room requires the glove or Fairy spell.  It does not require upstab.  If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”.  If this room appears in a route along with other glove-required rooms, then the requirement will simply read “glove required”.
 
+***
 
 _Overworld images rendered by Z2R Mapper._
 
