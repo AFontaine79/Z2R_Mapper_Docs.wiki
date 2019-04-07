@@ -34,7 +34,7 @@ Z2R Mapper provides a graphical map of all four overworld areas.
 * Towns have the town name appearing beneath them.  So does North Palace.
 Here is a sample screenshot:
 
-![](images/OverworldMapDemo.png)
+image
 
 This screenshot shows one item cave containing a pbag, one forest tile containing a red jar, three forced encounter tiles, the right-hand entrance to Fairy cave, and Great Palace.
 
