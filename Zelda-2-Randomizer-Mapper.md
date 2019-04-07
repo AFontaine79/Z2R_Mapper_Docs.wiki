@@ -151,7 +151,7 @@ Each route contains the following:
 * Directions (off by default)
 * Requirements (on by default)
 
-If a palace route (e.g. P5 Entrance to Item) has more than solution, then each solution will be displayed on a separate line as "Route 1", "Route 2", etc.  Each solution contains its own set of directions and requirements.
+If a palace route (e.g. P5 Entrance to Item) has more than solution, then each solution will be displayed on a separate line with the prefixes "Route 1", "Route 2", etc.  Each solution has its own set of directions and requirements.
 
 Requirements can be either “No requirements”, or any combination of the following:
 * N locked doors – If you don’t have the Magic Key, you will need this many small keys and/or Fairy casts.
@@ -173,7 +173,7 @@ Toggle on/off display of directions for each route (e.g. “left, down, left, dr
 Toggle on/off display of requirements.  Checked by default.
 
 ### Show Item to Boss Routing
-Check this to show routes going directly from the item room to the boss.  Unchecked by default.
+Toggle on/off display of routes going from the item room to the boss.  Unchecked by default.
 
 ### Locked Door Count for Entrance to Item Routing
 The locked door count for Entrance to Item always includes the locked door in front of the item.  Routes going from Item to Boss do not include this door.
@@ -184,7 +184,7 @@ P6 has a drop to room that is essentially glove-blocked.  You may only exit left
 
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/P6_GloveBlocked_DropRoom.png)
 
-However, it is possible that the drop from the room above is aligned such that you will land on the ceiling, which means you can exit left without the glove. In this case this room will not trigger a glove requirement.
+However, it is possible that the drop from the room above is aligned such that you will land on the ceiling, which means you can exit left without the glove. In this case this room will not trigger the glove requirement.
 
 ### Infinite Loop Pits
 P6 has a room that is both drop from and drop to and has left and right exits.  This room may trigger extra routing solutions.  If a route passes straight through this room left-to-right or right-to-left and this room is part of a circular pit, it will trigger the extra route.  The extra route will pass through all the drops once and then continue on in the intended direction.
