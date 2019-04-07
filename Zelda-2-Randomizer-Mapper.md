@@ -45,6 +45,7 @@ The reason for not showing OoB areas is that sometimes the Randomizer will have 
 
 ### Panning and Zoom Level
 Map images can be panned by using the arrow keys, grabbing and dragging with the mouse, or by using the scroll bars.
+
 Map images can be zoomed by using the Zoom In and Zoom Out buttons in the menu bar, or by using the + and - keys of the keyboard.  All maps are zoomed simultaneously and the zoom factor is shown in the menu bar.
 
 ### Western Hyrule Map Page
@@ -92,7 +93,7 @@ New Kasuto may be hidden.  If it is, a forest tile will be shown instead of a to
 
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/NewKasuto_Hidden.png)
 
-One of the palaces may be hidden.  If it is, then three-eye rock will be included.  The palace tile location will appear as normal terrain, but will still have the palace name overlaid on top of it.
+One of the palaces may be hidden.  If it is, then three-eye rock will appear somewhere on the map.  The palace tile location will appear as normal terrain, but will still have the palace name overlaid on top of it.
 
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/P6_Hidden.png)
 
@@ -121,7 +122,7 @@ There are four major item locations in Eastern Hyrule.
 * Pbag Cave #2
 
 There are two major item locations in Maze Island.
-* Major Container Cave
+* Magic Container Cave
 * Child Cave
 
 Additionally, New Kasuto has two major item locations.  These items are not shown on the Eastern Hyrule map.
@@ -141,7 +142,16 @@ Checking this option will show the full table of spell costs.  Unchecked by defa
 ## Palace Routing Page
 Shows directions and requirements for all palaces.  For convenience, this screen also shows the items contained within the palaces.  For the overworld location of palaces, check the item summary screen.
 
-By default, this screen will show only the requirements to get to the item or to the boss.  If there are multiple routes to the item or boss, then these will be labeled as “Route 1”, “Route 2”, etc.
+Each palace (except Great Palace) has three route types:
+* Entrance to Item (always visible)
+* Item to Boss (off by default)
+* Entrance to Boss (always visible)
+
+Each route contains the following:
+* Directions (off by default)
+* Requirements (on by default)
+
+If a palace route (e.g. P5 Entrance to Item) has more than solution, then each solution will be displayed on a separate line as "Route 1", "Route 2", etc.  Each solution contains its own set of directions and requirements.
 
 Requirements can be either “No requirements”, or any combination of the following:
 * N locked doors – If you don’t have the Magic Key, you will need this many small keys and/or Fairy casts.
@@ -174,7 +184,7 @@ P6 has a drop to room that is essentially glove-blocked.  You may only exit left
 
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/P6_GloveBlocked_DropRoom.png)
 
-However, it is possible that the drop from room is aligned such that you will land on the ceiling, which means you can exit left without the glove.  In this case this room will not trigger the “glove required” requirement.
+However, it is possible that the drop from the room above is aligned such that you will land on the ceiling, which means you can exit left without the glove. In this case this room will not trigger a glove requirement.
 
 ### Infinite Loop Pits
 P6 has a room that is both drop from and drop to and has left and right exits.  This room may trigger extra routing solutions.  If a route passes straight through this room left-to-right or right-to-left and this room is part of a circular pit, it will trigger the extra route.  The extra route will pass through all the drops once and then continue on in the intended direction.
@@ -209,17 +219,17 @@ Some rooms in Great Palace require special consideration.
 ### The L7 Room
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/GP_L7Room.png)
 
-The mapper considers this room impassible between the upper left and lower right.  Randomizer racing rules allow damage boost to illegally take the right exit from the top and reentering the room to get to the bottom.  This is considered a minor glitch.  The mapper will not show these routes.
+The mapper considers this room impassible between the upper left and lower right. Randomizer racing rules allow damage boost to illegally take the right exit from the top, then reentering the room to get to the bottom. This is considered a minor glitch. The mapper will not show these routes.
 
 ### Block Column Rooms
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/GP_BlockColumnRoom.png)
 
-These rooms are marked as Glove Required, Downstab Required when going from left to right, and Glove Required, Upstab Required when going from right to left.  There is no Jump or Fairy requirement for these rooms.  It is possible to get from right to left without Jump or Fairy.
+These rooms are Glove Required, Downstab Required when going from left to right, and Glove Required, Upstab Required when going from right to left. There is no Jump or Fairy spell requirement for these rooms. It is possible to get from right to left without Jump or Fairy.
 
 ### Glove or Fairy Room
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/GP_GloveOrFairyRoom.png)
 
-This room requires the glove or the Fairy spell to get from the left entrance to the pit.  It does not require upstab.  If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”.  If this room appears in a route along with other glove-required rooms, then the requirements will simply read “glove required”.
+This room requires the glove or Fairy spell to get from the left entrance to the pit. It does not require upstab. If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”. If this room appears in a route along with other glove-required rooms, then the routing requirements will read “glove required”.
 
 ***
 
