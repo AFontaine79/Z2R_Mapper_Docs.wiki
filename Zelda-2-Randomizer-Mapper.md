@@ -68,7 +68,8 @@ Note: The Death Mountain map is cropped to the number of rows and columns genera
 
 There are 16 passthrough caves in Death Mountain, labeled A through P.  Cave lettering assignments match this [this guide](http://www.videogamemaps.net/maps/nes/zelda2/Death%20Mountain%20Caves%20-%20Mephea.png) at videogamemaps.net.
 
-Directionality is not shown, except for 4-way caves.  In this case, the subscripts 1 through 4 indicate which entrance it is as follows:
+Directionality is not shown, except for 4-way caves.  In this case, the subscripts 1 through 4 identify the entrances as follows:
+
 image
 
 Hammer cave is identifiable because it will show the item on top of the cave entrance instead of a letter.
@@ -87,9 +88,11 @@ Eastern Hyrule has four passthrough caves.  These are labeled A through D in the
 * D – Second VoD cave just before GP
 
 New Kasuto may be hidden.  If it is, a forest tile will be shown instead of a town tile, but it will still be labeled with the name “New Kasuto”.
+
 image
 
 One of the palaces may be hidden.  If it is, then three-eye rock will be included.  The palace tile location will appear as normal terrain, but will still have the palace name overlaid on top of it.
+
 image
 
 ### Maze Island Map Page
@@ -125,6 +128,7 @@ Additionally, New Kasuto has two major item locations.  These items are not show
 * Magic Key Basement
 
 And finally, there are the palace item rooms.  These items are also not shown on the overworld maps.
+
 For Eastern and Western Hyrule and for palaces, the item summary will indicate the approximate overworld location (e.g. lower left, upper middle, etc.).
 
 ## Spell Summary Page
@@ -166,6 +170,7 @@ The locked door count for palace entrance to the item always includes the locked
 ## Special Routing Considerations for Palace 6
 ### Glove Blocked Drop Room
 P6 has a drop to room that is essentially glove-blocked.  You may only exit left and you need glove to do so.
+
 image
 
 However, it’s possible that the drop from room is aligned such that you will land on the ceiling, which you means you can exit left without the glove.  If this is the case, then this room will not trigger the “glove required” requirement.
@@ -184,12 +189,14 @@ Palace 6: Cross
 ### Rebonack Guarding Item
 Entrace to Item routes for palace 6 will always be flagged as Rebonack required.  If the passthrough Rebonack also appears on the way to the item room, the route requirement will read as “Rebonack required x 2”.
 Note: Even though Rebonac drops a key, both the locked door and the Rebonack are included in the requirements list.
+
 image
 
 For Item room to Boss routing, neither the Rebonack nor the locked door are counted.
 
 ### Passthrough Rebonack
 The passthrough Rebonack drops a key but has no locked door.  This mean you get one extra key.  This may or may not help you with locked doors.  It depends on whether or not he is placed after the last locked door.
+
 image
 
 Passthrough Rebonack
