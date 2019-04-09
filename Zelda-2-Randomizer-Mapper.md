@@ -234,7 +234,7 @@ These rooms are Glove Required, Downstab Required when going from left to right,
 ### Glove or Fairy Room
 ![](https://raw.githubusercontent.com/wiki/AFontaine79/Z2R_Mapper_Docs/images/GP_GloveOrFairyRoom.png)
 
-This room requires the glove or Fairy spell to get from the left entrance to the pit. It does not require upstab. If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”. If this room appears in a route along with other glove-required rooms, then the routing requirements will read “glove required”.
+This room requires the glove or Fairy spell to get from the left entrance to the pit. It does not require upstab. If this room appears in a route and there are no other glove requirements, then the routing requirements will read “glove or fairy required”. If this room appears in a route along with other glove-required rooms, then the routing requirements will read “glove required” and will not mention fairy spell.
 
 ***
 
