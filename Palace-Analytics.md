@@ -1,14 +1,16 @@
 # Palace Analytics
 
+Note: This is the documentation for the Palace Analytics feature of the Z2R Mapper.  Go [here](https://github.com/AFontaine79/Z2R_Mapper_Docs/wiki/Zelda-2-Randomizer-Mapper) for the main documentation page.
+
 The new palace analytics feature is available as of release 1.2.  This feature can be found in the File menu.  You do not need to open a ROM before using palace analytics.
 
 ## Overview
 
-Palace Analytics uses the palace routing engine to analyze palace solutions across a batch of Z2R ROM files.  Its purpose is to answer questions such as "What are the odds P3 will require the glove?" or "Is it better to take the drop or go straight in P4?"
+Palace Analytics uses the palace routing engine to analyze palace solutions across a batch of Z2R ROM files.  Its purpose is to answer questions such as "_What are the odds P3 will require the glove?_" or "_Should I take the drop in P4?_"
 
 Keep in mind, some statistics will can affected by the Randomizer settings or the route type selected for analysis.
-* For example, a long GP is more likely to require glove or Fairy spell.
-* For example, P2 is more likely to require Jump or Fairy spell in an Entrance to Item analysis than with an Entrance to Boss analysis.
+* Example of randomizer setting that will affect results: a long GP is more likely to require glove or Fairy spell.
+* Example of route selection that will affect results: P2 is more likely to require Jump or Fairy spell in an Entrance to Item analysis than with an Entrance to Boss analysis.
 
 ## Usage
 
@@ -91,6 +93,13 @@ The Palace Analytics tool only generates CSV files.  You may want to convert the
 * Adjusting column widths to properly fit their headers
 * Using Freeze Pains to lock the header rows at the top
 * Using Format Cells to set probability values (anything from 0 to 1) to Percentage
+
+## Already built spreadsheets
+
+Analyses across a batch of 5000 ROM files have already been performed and uploaded to this repository.  They are available as Excel spreadsheets.
+* [Palace Route Requirements](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Palace%20Route%20Requirements.xlsx)
+* [Which Way Report for Entrance to Item](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Which%20Way%20to%20Item.xlsx)
+* [Which Way Report for Entrance to Boss](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Which%20Way%20to%20Item.xlsx)
 
 ## A note about palace layout and graph theory
 
