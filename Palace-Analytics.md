@@ -52,11 +52,12 @@ The bottom of half of the Palace Analytics dialog provides access to the report 
 
 #### Report Type
 
-**Which Way to Go:** Builds a cross-reference table saying how often a given exit was the correct choice based on a given entrance.  _This report is only useful for decision point rooms._  The columns have two headings.  The first heading says how the room was entered: From the Right, From Above (via elevator), From Below (via elevator), From the Left, of From Drop (i.e. drop into).  Each of these comprise a group of columns.  The second heading divides the above into possible exit paths: Go Left, Go Down (via elevator), Go Up (via elevator), Go Right, or Take Drop.  The rows represent individual rooms.  Each cell has a value from 0 to 1 indicating the likelihood of it being the correct path.  Here is what this looks like for an Entrance to Boss analysis.<br>
+**Which Way to Go:** Builds a cross-reference table showing how often a given exit was the correct choice based on a given entrance.  _This report is only useful for decision point rooms._  The columns have two headings.  The first heading says how the room was entered: From the Right, From Above (via elevator), From Below (via elevator), From the Left, of From Drop (i.e. drop into).  Each of these comprise a group of columns.  The second heading divides the above into possible exit paths: Go Left, Go Down (via elevator), Go Up (via elevator), Go Right, or Take Drop.  The rows represent individual rooms.  Each cell has a value from 0 to 1 indicating the likelihood of it being the correct path.  Here is what this looks like for an Entrance to Boss analysis.
+
 ![](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/images/Which_Way_Example.png)
 
 Examples of how to read this:
-* In GP, if I enter the Jackimus Room from the right, there is a 65% chance I should go down.
+* In GP, if I enter the Jackimus Room from the right, there is a 65% chance I should take the elevator down.
 * In GP, if I enter the EON room from the left, there is a 71% chance I should take the drop.
 
 **Correct Path Based on Room Entrance:** Gives the likelihood of a room being entered from the identified direction for a particular route type.
