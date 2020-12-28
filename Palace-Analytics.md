@@ -12,7 +12,7 @@ Keep in mind, some statistics will can affected by the Randomizer settings or th
 * Example of randomizer setting that will affect results: a long GP is more likely to require glove or Fairy spell.
 * Example of route selection that will affect results: P2 is more likely to require Jump or Fairy spell in an Entrance to Item analysis than with an Entrance to Boss analysis.
 
-If you are not interested in learning how to use the Palace Analytics feature, go [here](#already-built-spreadsheets) for pre-generated reports.
+**TL;DR** If you are not interested in learning how to use the Palace Analytics feature, go [here](#already-built-spreadsheets) for pre-generated reports.
 
 ## Usage
 
