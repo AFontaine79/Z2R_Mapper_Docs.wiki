@@ -1,6 +1,6 @@
 # Palace Analytics
 
-Note: This is the documentation for the Palace Analytics feature of the Z2R Mapper.  Go [here](https://github.com/AFontaine79/Z2R_Mapper_Docs/wiki/Zelda-2-Randomizer-Mapper) for the main documentation page.
+Note: This is the documentation for the Palace Analytics feature of the Z2R Mapper.  Go [here](#Already-built-spreadhsheets) for the main documentation page.
 
 The new palace analytics feature is available as of release 1.2.  This feature can be found in the File menu.  You do not need to open a ROM before using palace analytics.
 
@@ -12,12 +12,7 @@ Keep in mind, some statistics will can affected by the Randomizer settings or th
 * Example of randomizer setting that will affect results: a long GP is more likely to require glove or Fairy spell.
 * Example of route selection that will affect results: P2 is more likely to require Jump or Fairy spell in an Entrance to Item analysis than with an Entrance to Boss analysis.
 
-## Already built spreadsheets
-
-Analyses across a batch of 5000 ROM files have already been performed and uploaded to this repository.  They are available as Excel spreadsheets.
-* [Palace Route Requirements](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Palace%20Route%20Requirements.xlsx)
-* [Which Way Report for Entrance to Item](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Which%20Way%20to%20Item.xlsx)
-* [Which Way Report for Entrance to Boss](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Which%20Way%20to%20Item.xlsx)
+If you are not interested in learning how to use the Palace Analytics feature, go [here](https://github.com/AFontaine79/Z2R_Mapper_Docs/tree/master/palace_statistics) for pre-generated reports.
 
 ## Usage
 
@@ -100,6 +95,13 @@ The Palace Analytics tool only generates CSV files.  You may want to convert the
 * Adjusting column widths to properly fit their headers
 * Using Freeze Pains to lock the header rows at the top
 * Using Format Cells to set probability values (anything from 0 to 1) to Percentage
+
+## Already built spreadsheets
+
+Analyses across a batch of 5000 ROM files have already been performed and uploaded to this repository.  They are available as Excel spreadsheets.
+* [Palace Route Requirements](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Palace%20Route%20Requirements.xlsx)
+* [Which Way Report for Entrance to Item](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Which%20Way%20to%20Item.xlsx)
+* [Which Way Report for Entrance to Boss](https://github.com/AFontaine79/Z2R_Mapper_Docs/blob/master/palace_statistics/Which%20Way%20to%20Item.xlsx)
 
 ## A note about palace layout and graph theory
 
